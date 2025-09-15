@@ -1,0 +1,84 @@
+/* @import url('@/assets/iconfont/iconfont.css'); */
+@import url('https://at.alicdn.com/t/c/font_3783952_huf3vbb82l8.css');
+
+:root {
+  font-family: Inter, Avenir, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#app {
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+.el-tabs__nav.is-top .el-tabs__item.is-top:nth-child(2) {
+  padding-left: 20px;
+}
+
+.el-tabs__content {
+  height: calc(100vh - 64px - 55px);
+  overflow: auto !important;
+}
+
+/* 定义滚动条高宽及背景
+ 高宽分别对应横竖滚动条的尺寸 */
+ ::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+/* 定义滚动条轨道
+内阴影+圆角 */
+::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* 定义滑块
+内阴影+圆角 */
+::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+  background-color: #ddd;
+}

@@ -1,0 +1,65 @@
+{
+  "id": "3783952",
+  "name": "gemdale-lowcode",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "11132427",
+      "name": "video",
+      "font_class": "video",
+      "unicode": "e663",
+      "unicode_decimal": 58979
+    },
+    {
+      "icon_id": "10097949",
+      "name": "旋转",
+      "font_class": "rotate",
+      "unicode": "e680",
+      "unicode_decimal": 59008
+    },
+    {
+      "icon_id": "695193",
+      "name": "图片",
+      "font_class": "img",
+      "unicode": "e640",
+      "unicode_decimal": 58944
+    },
+    {
+      "icon_id": "11523546",
+      "name": "可视化平台icon_输入框",
+      "font_class": "input",
+      "unicode": "e6f0",
+      "unicode_decimal": 59120
+    },
+    {
+      "icon_id": "77403",
+      "name": "链接",
+      "font_class": "link",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "1503655",
+      "name": "表格",
+      "font_class": "table",
+      "unicode": "e637",
+      "unicode_decimal": 58935
+    },
+    {
+      "icon_id": "1766470",
+      "name": "符号-按钮",
+      "font_class": "button",
+      "unicode": "e690",
+      "unicode_decimal": 59024
+    },
+    {
+      "icon_id": "19652319",
+      "name": "文本",
+      "font_class": "text",
+      "unicode": "e60b",
+      "unicode_decimal": 58891
+    }
+  ]
+}
